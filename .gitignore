@@ -1,0 +1,21 @@
+# Dataset
+customer-complaints.csv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+.env/
+
+# Generated model
+*.pkl
+*.joblib
+
+# Generated output
+*.csv
+*.png
+
+# Mac system files
+.DS_Store
